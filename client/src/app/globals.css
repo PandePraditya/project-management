@@ -1,0 +1,54 @@
+@import "@svar-ui/react-gantt/all.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root,
+.app {
+  height: 100%;
+  width: 100%;
+  @apply text-sm;
+  @apply bg-white;
+  @apply dark:bg-black;
+}
+
+/* TIMELINE STYLING */
+
+/* Light mode — override SVAR defaults */
+.timeline {
+  --wx-gantt-header-background: #ffffff;
+  --wx-gantt-background: #ffffff;
+  --wx-gantt-border-color: #e6e4e4;
+  --wx-gantt-task-color: #aeb8c2;
+  --wx-gantt-task-border-color: #aeb8c2;
+  --wx-gantt-row-odd-background: #ffffff;
+  --wx-gantt-row-even-background: #f5f5f5;
+  --wx-color-font: #333333;
+  --wx-color-secondary-font: #555555;
+}
+
+/* Dark mode */
+.timeline.dark {
+  --wx-gantt-header-background: #1d2025;
+  --wx-gantt-background: #101214;
+  --wx-gantt-border-color: #2d3135;
+  --wx-gantt-task-color: #4b5563;
+  --wx-gantt-task-border-color: #6b7280;
+  --wx-gantt-row-odd-background: #1d2025;
+  --wx-gantt-row-even-background: #252b30;
+  --wx-color-font: #ffffff;
+  --wx-color-secondary-font: #a0aec0;
+}
+
+::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
